@@ -1,0 +1,7 @@
+require("core.options")
+require("core.keymaps")
+require("core.configs")
+require("lazy").setup("plugins")
+require("config.options")
+require("config.keymaps")
+require("config.configs")
