@@ -1,0 +1,86 @@
+{
+  "data/fYcz8esp6Ke1": {
+    "input": ".Widgets, .Overlay {\n  color: #acacfc;\n}\n\n.Settings {\n  .plane{\n    border-radius: 0%;\n    background-color: #acacfc;\n    border: .125rem solid;\n\n    .Widget, select {\n      border-radius: 0%;\n      background-color: #acacfc;\n      border: .125rem solid;\n\n      .title--buttons .button--icon   {\n        background-color: #acacfc;\n      }\n\n      .settings .ImageSettings label input {\n          border-radius: 0%;\n          background-color: #acacfc;\n          border: .125rem solid;\n\n        &::file-selector-button{\n          display: none;\n          }\n        }\n      }\n    }\n  }\n}\n\n"
+  },
+  "widget/DxUd647wrgws": {
+    "id": "DxUd647wrgws",
+    "key": "widget/weather",
+    "order": 4,
+    "display": { "position": "bottomLeft", "fontSize": 22 }
+  },
+  "widget/default-greeting": null,
+  "focus": false,
+  "locale": "en",
+  "timeZone": null,
+  "data/DxUd647wrgws": {
+    "showDetails": true,
+    "units": "si",
+    "latitude": 27.7017,
+    "longitude": 85.3206,
+    "name": "Kathmandu"
+  },
+  "widget/fA1jhd5DHFIF": null,
+  "data/default-time": {
+    "mode": "digital",
+    "hour12": false,
+    "showDate": false,
+    "showMinutes": true,
+    "showSeconds": false,
+    "showDayPeriod": true,
+    "timeZone": null,
+    "name": ""
+  },
+  "widget/xleLBPQW-UnB": null,
+  "widget/1Aik5eYdOdoD": null,
+  "widget/2NPyxm3kWZ4X": null,
+  "widget/EzLXUmnfyNTx": null,
+  "data/NB-xJMDuQtre": { "messages": ["晴れたね。今夜は月が見えるかも"] },
+  "widget/NB-xJMDuQtre": {
+    "id": "NB-xJMDuQtre",
+    "key": "widget/message",
+    "order": 1,
+    "display": { "position": "topCentre", "fontSize": 16 }
+  },
+  "widget/default-time": {
+    "id": "default-time",
+    "key": "widget/time",
+    "order": 0,
+    "display": { "position": "topRight", "fontSize": 14 }
+  },
+  "widget/QUvq6PM7LBMz": null,
+  "widget/iqwjqwIotoTB": null,
+  "data/iAkwnqF5AD3w": {
+    "columns": 1,
+    "links": [
+      { "url": "https://mail.google.com", "icon": "mail" },
+      { "url": "https://gemini.google.com", "icon": "smile" },
+      { "url": "https://github.com", "icon": "github" },
+      { "url": "http://localhost:8080", "icon": "alert-circle" },
+      { "url": "https://supabase.com", "icon": "database" },
+      { "url": "https://www.youtube.com", "icon": "youtube" }
+    ],
+    "visible": true,
+    "linkOpenStyle": false
+  },
+  "widget/f8iS-ZBoqGRS": null,
+  "widget/UQ1K-Y0udmUT": null,
+  "widget/iAkwnqF5AD3w": {
+    "id": "iAkwnqF5AD3w",
+    "key": "widget/links",
+    "order": 2,
+    "display": { "position": "bottomRight", "fontSize": 22 }
+  },
+  "background": {
+    "id": "d18zI6MzYKO2",
+    "key": "background/image",
+    "display": { "blur": 0, "luminosity": 0 }
+  },
+  "widget/fYcz8esp6Ke1": {
+    "id": "fYcz8esp6Ke1",
+    "key": "widget/css",
+    "order": 3,
+    "display": { "position": "middleCentre" }
+  },
+  "version": 3
+}
+
